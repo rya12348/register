@@ -1,0 +1,11 @@
+{
+  "subdomain": "ink",
+  "domain": "thedev.me",
+  "email_or_discord": "cadoffryan@gmail.com",
+  "github_username": "rya12348",
+  "description": "Ink - a school-friendly browser: opens sites and games through its own proxy instead of the real address.",
+  "records": {
+    "CNAME": ["ink-harbor-2f9.pages.dev"]
+  },
+  "proxied": false
+}
